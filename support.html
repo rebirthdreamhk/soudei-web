@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#343bb5" />
+    <title>數地 Sou Dei · 技術支援與常見問題 Support</title>
+    <style>
+      :root {
+        --bg: #f7f8fc;
+        --panel: #ffffff;
+        --ink: #22253d;
+        --muted: #5f6582;
+        --line: #e4e7f2;
+        --accent: #343bb5;
+        --accent-soft: #eef0ff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Helvetica Neue", sans-serif;
+        line-height: 1.75;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .badge {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        background: var(--accent);
+        color: #fff;
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        font-size: 20px;
+      }
+      .brand strong { display: block; font-size: 18px; line-height: 1.2; }
+      .brand span { font-size: 12px; color: var(--muted); letter-spacing: 0.06em; }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      nav a, .lang-btn {
+        font-size: 14px;
+        padding: 8px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        color: var(--ink);
+        text-decoration: none;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .lang-btn {
+        background: var(--accent-soft);
+        border-color: #cfd4fb;
+        color: var(--accent);
+      }
+      main {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 28px 26px;
+        box-shadow: 0 8px 24px rgba(34, 37, 61, 0.04);
+      }
+      h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.3; }
+      .lead { margin: 0 0 22px; color: var(--muted); }
+      details {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 14px 16px;
+        margin-bottom: 12px;
+        background: #fafbfe;
+      }
+      summary {
+        font-weight: 700;
+        cursor: pointer;
+        color: var(--ink);
+      }
+      details p {
+        margin: 10px 0 0;
+        color: var(--muted);
+      }
+      .contact-card {
+        margin-top: 24px;
+        padding: 18px 20px;
+        border-radius: 14px;
+        background: var(--accent-soft);
+        border: 1px solid #d6dafc;
+      }
+      .contact-card h2 {
+        margin: 0 0 8px;
+        font-size: 18px;
+        color: var(--accent);
+      }
+      .contact-btn {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 10px 18px;
+        border-radius: 10px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      footer {
+        margin-top: 24px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="badge">數</div>
+          <div>
+            <strong>數地 · Sou Dei</strong>
+            <span>HKDSE MATHEMATICS</span>
+          </div>
+        </div>
+        <nav>
+          <a href="./privacy.html" data-zh="私隱政策" data-en="Privacy Policy">私隱政策</a>
+          <button type="button" class="lang-btn" id="lang-toggle">English</button>
+        </nav>
+      </header>
+
+      <main>
+        <article id="content-zh">
+          <h1>技術支援與常見問題</h1>
+          <p class="lead">使用「數地（Sou Dei）」時遇到問題，或者發現題目錯字與建議，歡迎先睇以下常見問題或直接聯絡我們。</p>
+
+          <details open>
+            <summary>1. 換咗新 iPad／iPhone 或重裝 App，點樣攞返已購買嘅模擬卷？</summary>
+            <p>請確保裝置已登入原本購買時使用嘅同一個 Apple ID，再打開「數地 → 模擬考試」，撳頁頂嘅「恢復購買」，系統就會向 Apple App Store 驗證並重新解鎖你買過嘅模擬卷。</p>
+          </details>
+
+          <details>
+            <summary>2. 點樣把練習紀錄、手寫草稿同阿點嘅衫／傢俬搬去另一部裝置？</summary>
+            <p>數地所有紀錄預設保留喺本機裝置。你可以喺舊機打開「設定 → 備份及資料管理 → 匯出備份」，將 JSON 備份檔儲存到「檔案（iCloud 雲碟或 AirDrop）」，再喺新機按「匯入備份」即可完整還原。</p>
+          </details>
+
+          <details>
+            <summary>3. 我係 EMI 學生，可唔可以用中文睇介面、用英文做數學題？</summary>
+            <p>可以！打開「設定 → 語言設定」，將「數地介面」揀中文，而「課題及題目」揀 English，就可以中文操作介面、全英文操數同考模擬卷。阿點對話同房間語言亦可以獨立設定。</p>
+          </details>
+
+          <details>
+            <summary>4. 點樣開啟或關閉通知提醒？</summary>
+            <p>數地直接使用 iOS 系統原生通知設定。請到 iPhone／iPad 的「設定 → 通知 → 數地」，即可隨時開啟或關閉通知。</p>
+          </details>
+
+          <details>
+            <summary>5. 發現題目、答案或詳解疑似有錯字點算？</summary>
+            <p>非常感謝你幫手核對！請電郵話我哋知「課題名稱／模擬卷編號及題號」（附截圖更佳），我哋核實後會盡快喺下個版本修正。</p>
+          </details>
+
+          <div class="contact-card">
+            <h2>聯絡我們 / 回報問題</h2>
+            <p>歡迎查詢、回報錯題或提出功能建議，亦歡迎學校及老師查詢集體授權。</p>
+            <a class="contact-btn" href="mailto:rebirthdreamhk@gmail.com?subject=%E6%95%B8%E5%9C%B0%20Sou%20Dei%20%E6%94%AF%E6%8F%B4%E6%9F%A5%E8%A9%A2">電郵聯絡：rebirthdreamhk@gmail.com</a>
+          </div>
+        </article>
+
+        <article id="content-en" hidden>
+          <h1>Support &amp; FAQ</h1>
+          <p class="lead">Need help with Sou Dei, spotted a typo in a question, or want to share feedback? Check the FAQ below or reach out directly.</p>
+
+          <details open>
+            <summary>1. How do I restore purchased mock exam papers after reinstalling or switching devices?</summary>
+            <p>Make sure you are signed in with the same Apple ID used for your original purchase, then open Sou Dei → Mock Exams and tap “Restore purchases”. Apple App Store will verify and unlock all previously purchased papers.</p>
+          </details>
+
+          <details>
+            <summary>2. How do I transfer my study history, handwriting drafts, and Dot’s collection to a new device?</summary>
+            <p>Because Sou Dei stores all study data privately on your device, open Settings → Backup and data → Export backup on your old device to save a JSON file (e.g. via Files / iCloud Drive / AirDrop), then tap Import backup on your new device.</p>
+          </details>
+
+          <details>
+            <summary>3. Can I browse the app in Chinese while practising mathematics in English (EMI)?</summary>
+            <p>Yes! Go to Settings → Language settings. You can set the App Interface language and the Topics &amp; Questions language independently (as well as Dot’s chat and room language).</p>
+          </details>
+
+          <details>
+            <summary>4. How do I manage notification reminders?</summary>
+            <p>Sou Dei uses standard iOS system notification settings. Go to iOS Settings → Notifications → Sou Dei to enable or disable notifications at any time.</p>
+          </details>
+
+          <details>
+            <summary>5. How do I report a question typo or solution issue?</summary>
+            <p>Thank you for helping keep the question bank sharp! Email us the topic name or mock paper &amp; question number (a screenshot helps), and we will verify and fix it in the next update.</p>
+          </details>
+
+          <div class="contact-card">
+            <h2>Contact Us / Report an Issue</h2>
+            <p>Questions, bug reports, feature ideas, and school licensing enquiries are always welcome.</p>
+            <a class="contact-btn" href="mailto:rebirthdreamhk@gmail.com?subject=Sou%20Dei%20Support%20Enquiry">Email: rebirthdreamhk@gmail.com</a>
+          </div>
+        </article>
+      </main>
+
+      <footer>數地 · Sou Dei — 一步一步，做到明。</footer>
+    </div>
+
+    <script>
+      (() => {
+        const btn = document.getElementById("lang-toggle");
+        const zh = document.getElementById("content-zh");
+        const en = document.getElementById("content-en");
+        const links = document.querySelectorAll("[data-zh][data-en]");
+        let isEn = false;
+        btn.addEventListener("click", () => {
+          isEn = !isEn;
+          zh.hidden = isEn;
+          en.hidden = !isEn;
+          btn.textContent = isEn ? "繁體中文" : "English";
+          document.documentElement.lang = isEn ? "en" : "zh-HK";
+          links.forEach((el) => {
+            el.textContent = isEn ? el.dataset.en : el.dataset.zh;
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
